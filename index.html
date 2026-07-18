@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rateline — Currency Converter</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="card">
+  <h1>Rateline</h1>
+  <p class="sub">Live currency conversion — rates fetched from a public exchange-rate API.</p>
+
+  <div class="row">
+    <input type="number" id="amount" value="1" min="0" step="any" aria-label="Amount">
+    <select id="fromCurrency" aria-label="From currency"></select>
+  </div>
+
+  <div class="swap-row">
+    <button class="swap-btn" id="swapBtn" title="Swap currencies" aria-label="Swap currencies">⇅</button>
+  </div>
+
+  <div class="row">
+    <input type="text" id="convertedAmount" readonly aria-label="Converted amount">
+    <select id="toCurrency" aria-label="To currency"></select>
+  </div>
+
+  <div class="result" id="rateLine" hidden>
+    <span id="rateText"></span>
+    <span class="rate" id="rateSmall"></span>
+  </div>
+
+  <div class="status" id="status"></div>
+  <div class="updated" id="updated"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
